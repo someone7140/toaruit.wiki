@@ -6,7 +6,7 @@
 　・使用しているjqueryは2.2.3です。<br/>
 
 ### 3.ソースの構成
-　【HTML】
-　　・/war/test_chart_bubble.html：サンプルのHTML
-　【JavaScript】
+　【HTML】<br/>
+　　・/war/test_chart_bubble.html：サンプルのHTML<br/>
+　【JavaScript】<br/>
 　　・/war/js_bubble/chart_bubble_test.js：サンプルのjsファイル
